@@ -2,7 +2,7 @@
 <h3 align="center">Backend Engineer | Python & Frappe Developer | AI Automation Enthusiast</h3>
 
 <p align="center">
-Software Developer at <b>Tridots Tech</b> • 1.10+ Years Experience  
+Software Developer at <b>Tridots Tech</b> • 2+ Years Experience  
 Building scalable backend systems & intelligent automation workflows
 </p>
 
